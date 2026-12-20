@@ -1,0 +1,26 @@
+[package]
+name = "mecari-rs"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "Apache-2.0"
+description = "Unofficial pure-Rust port of the inference of Google's Mecari, a Japanese pronunciation and pitch-accent predictor"
+repository = "https://github.com/willailora/mecari-rs"
+readme = "README.md"
+keywords = ["japanese", "pronunciation", "pitch-accent", "tts", "furigana"]
+categories = ["text-processing", "localization", "accessibility"]
+exclude = ["tools/"]
+
+[lib]
+name = "mecari"
+
+[dependencies]
+unicode-normalization = "0.1"
+unicode-segmentation = "1"
+caseless = "0.2"
+
+[dev-dependencies]
+serde_json = "1"
+
+# Its own workspace, not part of a parent folder's.
+[workspace]
